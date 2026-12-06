@@ -5,6 +5,7 @@ This is where to report problems with, and ask for changes to, Mark Benson's Vas
 - Commands & Colors: Napoleonics UE, Ancients UE, Medieval UE and Samurai Battles UE (the **Ultimate Edition**
   modules for GMT Games' Commands & Colors series)
 - The Weimar Republic Extended Edition (built on Joel Toppen's original Vassal module)
+- Waterloo 200 (Vento Nuovo Games' game of the battle of 18 June 1815)
 
 **[Report a problem](../../issues/new/choose)**: pick **Commands & Colors UE** for those modules, or **Other modules** for the rest; choose your module in the form. No GitHub account is needed: each module's
 **Report an issue** in its Help menu sends the report for you, with the details filled in. Please attach the game log
@@ -55,4 +56,5 @@ Commands & Colors: Napoleonics, Ancients, Medieval and Samurai Battles are desig
 GMT Games, LLC; The Weimar Republic is designed by Gunnar Holmbäck and published by GMT Games, LLC. Game material
 © GMT Games, LLC, used under GMT's terms for electronic versions. The modules are unofficial: not GMT products and
 not endorsed by GMT Games or the designers. The Weimar Republic Extended Edition extends Joel Toppen's original Vassal
-module. Modules © 2026 Mark Benson, all rights reserved.
+module. Waterloo 200 is designed by Emanuele Santandrea and published by Vento Nuovo Games; game material © Vento Nuovo
+Games, and that module is unofficial, not endorsed by Vento Nuovo Games. Modules © 2026 Mark Benson, all rights reserved.

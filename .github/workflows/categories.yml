@@ -25,6 +25,7 @@ jobs:
               [["Commands & Colors: Samurai Battles UE", "CCSB UE", "C&C Samurai Battles UE"], ["mod: C&C Samurai Battles UE", ...CC]],
               [["The Weimar Republic Extended Edition", "Weimar Republic XE", "Weimar XE"], ["mod: Weimar Republic XE", "vendor: GMT Games", "designer: Gunnar Holmbäck"]],
               [["Racket Dice"], ["mod: Racket Dice", "designer: Matt Calkins"]],
+              [["Waterloo 200", "W200"], ["mod: Waterloo 200", "vendor: Vento Nuovo Games", "designer: Emanuele Santandrea"]],
             ];
             const key = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
             const find = (s) => { const k = key(s); const e = k && MODULES.find(([names]) => names.some((n) => key(n) === k)); return e ? e[1] : null; };
