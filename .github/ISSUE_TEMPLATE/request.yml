@@ -6,7 +6,7 @@ body:
     id: module
     attributes:
       label: Module
-      description: "Sets the request's module category. Filled in by the module; otherwise type its name, e.g. \"Commands & Colors: Napoleonics UE\", \"Commands & Colors: Ancients UE\", \"Commands & Colors: Medieval UE\", \"Commands & Colors: Samurai Battles UE\", \"The Weimar Republic Extended Edition\" or \"Waterloo 200\"."
+      description: "Sets the request's module category. Filled in by the module; otherwise type its name, e.g. \"Commands & Colors: Napoleonics UE\", \"Commands & Colors: Ancients UE\", \"Commands & Colors: Medieval UE\", \"Commands & Colors: Samurai Battles UE\", \"The Weimar Republic Extended Edition\" \"Waterloo 200\" or \"Fleet Series\"."
       placeholder: "Commands & Colors: Napoleonics UE"
     validations:
       required: true

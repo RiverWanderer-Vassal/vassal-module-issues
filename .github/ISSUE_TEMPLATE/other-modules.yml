@@ -1,5 +1,5 @@
 name: "Other modules: problem or request"
-description: "Something went wrong in, or you would like something added to, one of Mark Benson's other Vassal modules (The Weimar Republic Extended Edition, Waterloo 200 and more). Each module's Help menu can send this for you, without a GitHub account."
+description: "Something went wrong in, or you would like something added to, one of Mark Benson's other Vassal modules (The Weimar Republic Extended Edition, Waterloo 200, Fleet Series and more). Each module's Help menu can send this for you, without a GitHub account."
 title: ""
 labels: ["needs-triage"]
 body:
@@ -13,7 +13,7 @@ body:
     id: module
     attributes:
       label: Module
-      description: "Sets the report's module category (e.g. mod: Weimar Republic XE). Filled in by the module; otherwise type its name: \"The Weimar Republic Extended Edition\", \"Waterloo 200\" or \"Racket Dice\"."
+      description: "Sets the report's module category (e.g. mod: Weimar Republic XE). Filled in by the module; otherwise type its name: \"The Weimar Republic Extended Edition\", \"Waterloo 200\", \"Fleet Series\" or \"Racket Dice\"."
       placeholder: "The Weimar Republic Extended Edition"
     validations:
       required: true
