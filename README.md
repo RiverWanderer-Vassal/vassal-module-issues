@@ -6,6 +6,7 @@ This is where to report problems with, and ask for changes to, Mark Benson's Vas
   modules for GMT Games' Commands & Colors series)
 - The Weimar Republic Extended Edition (built on Joel Toppen's original Vassal module)
 - Waterloo 200 (Vento Nuovo Games' game of the battle of 18 June 1815)
+- Fleet Series (Victory Games' 2nd Fleet first, then the other Fleet games)
 
 **[Report a problem](../../issues/new/choose)**: pick **Commands & Colors UE** for those modules, or **Other modules** for the rest; choose your module in the form. No GitHub account is needed: each module's
 **Report an issue** in its Help menu sends the report for you, with the details filled in. Please attach the game log
