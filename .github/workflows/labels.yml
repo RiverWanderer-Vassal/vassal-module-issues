@@ -29,9 +29,12 @@ jobs:
           gh label create "mod: C&C Samurai Battles UE" --color "b0302a" --description "Module: Commands & Colors: Samurai Battles UE" --force
           gh label create "mod: Weimar Republic XE" --color "7a1f1f" --description "Module: The Weimar Republic Extended Edition" --force
           gh label create "mod: Racket Dice" --color "2b7a78" --description "Module: Racket Dice" --force
+          gh label create "mod: Waterloo 200" --color "2f5d3a" --description "Module: Waterloo 200" --force
           gh label create "vendor: GMT Games" --color "ededed" --description "Game published by GMT Games" --force
           gh label create "designer: Richard Borg" --color "ededed" --description "Game designed by Richard Borg" --force
           gh label create "designer: Gunnar Holmbäck" --color "ededed" --description "Game designed by Gunnar Holmbäck" --force
+          gh label create "vendor: Vento Nuovo Games" --color "ededed" --description "Game published by Vento Nuovo Games" --force
+          gh label create "designer: Emanuele Santandrea" --color "ededed" --description "Game designed by Emanuele Santandrea" --force
           gh label create "designer: Matt Calkins" --color "ededed" --description "Game designed by Matt Calkins" --force
           gh label create "series: Commands & Colors" --color "ededed" --description "Game in the Commands & Colors series" --force
           gh label create "feedback" --color "c2e0c6" --description "Feedback from a module's tutorial, scenario browser or Extended Edition" --force
@@ -67,3 +70,4 @@ jobs:
             tag "$m" "vendor: GMT Games" "designer: Richard Borg" "series: Commands & Colors"
           done
           tag "mod: Weimar Republic XE" "vendor: GMT Games" "designer: Gunnar Holmbäck"
+          tag "mod: Waterloo 200" "vendor: Vento Nuovo Games" "designer: Emanuele Santandrea"
