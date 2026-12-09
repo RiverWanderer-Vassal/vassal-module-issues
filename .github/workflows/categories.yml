@@ -27,6 +27,7 @@ jobs:
               [["Racket Dice"], ["mod: Racket Dice", "designer: Matt Calkins"]],
               [["Waterloo 200", "W200"], ["mod: Waterloo 200", "vendor: Vento Nuovo Games", "designer: Emanuele Santandrea"]],
               [["Fleet Series", "FLT"], ["mod: Fleet Series", "vendor: Victory Games", "designer: Joseph Balkoski", "series: Fleet"]],
+              [["Here I Stand", "HIS"], ["mod: Here I Stand", "vendor: GMT Games", "designer: Ed Beach"]],
             ];
             const key = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
             const find = (s) => { const k = key(s); const e = k && MODULES.find(([names]) => names.some((n) => key(n) === k)); return e ? e[1] : null; };
