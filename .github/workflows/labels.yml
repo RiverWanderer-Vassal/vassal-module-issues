@@ -41,6 +41,8 @@ jobs:
           gh label create "vendor: Victory Games" --color "ededed" --description "Game published by Victory Games" --force
           gh label create "designer: Joseph Balkoski" --color "ededed" --description "Game designed by Joseph Balkoski" --force
           gh label create "series: Fleet" --color "ededed" --description "Game in the Fleet series" --force
+          gh label create "mod: Here I Stand" --color "455a64" --description "Module: Here I Stand" --force
+          gh label create "designer: Ed Beach" --color "ededed" --description "Game designed by Ed Beach" --force
           gh label create "feedback" --color "c2e0c6" --description "Feedback from a module's tutorial, scenario browser or Extended Edition" --force
           gh label create "tutorial" --color "c5def5" --description "About a module's tutorial" --force
           gh label create "scenarios" --color "c5def5" --description "About a module's scenarios and maps" --force
@@ -76,3 +78,4 @@ jobs:
           tag "mod: Weimar Republic XE" "vendor: GMT Games" "designer: Gunnar Holmbäck"
           tag "mod: Waterloo 200" "vendor: Vento Nuovo Games" "designer: Emanuele Santandrea"
           tag "mod: Fleet Series" "vendor: Victory Games" "designer: Joseph Balkoski" "series: Fleet"
+          tag "mod: Here I Stand" "vendor: GMT Games" "designer: Ed Beach"
