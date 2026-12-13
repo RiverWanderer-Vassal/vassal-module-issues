@@ -48,11 +48,7 @@ jobs:
               return;
             }
             await github.rest.issues.createComment({ ...req, body: [
-              "Thanks for the report. There's no game file attached yet, and it's usually what finds the fault.",
+              "Thanks for the report. There's no game file with it yet, and it's usually what finds the fault.",
               "",
-              "In the module, **Help › Report an issue…** prepares the files and opens their folder. Please drag the",
-              "`… game files.zip` (game log and saved game) into a comment here, with any screenshots. If you saved the game",
-              "yourself, zip the `.vlog`/`.vsav` first: GitHub doesn't accept those file types on their own.",
-              "",
-              "The *needs-files* label comes off by itself once a file is attached."
+              "Reporter: in the module, **Help › Report an issue…** sends the report with its game files (no account needed)."
             ].join("\n") });
