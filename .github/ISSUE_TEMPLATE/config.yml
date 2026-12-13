@@ -1,6 +1,5 @@
-# Reports come only from the modules (Mark, 13 Dec 2026: "I don't want to entertain the possibility of malicious
-# attachments"): each module's Help › Report an issue… sends them through the report service, with only files the
-# module makes. No browser forms here, and no blank issues; outside collaborators are held off by the repository's
+# Reports come only from the modules (Mark, 13 Dec 2026: "don't allow anonymous, arbitrary attachments"): each module's
+# Help › Report an issue… sends them through the report service, with only files the module makes. No browser forms here, and no blank issues; outside collaborators are held off by the repository's
 # interaction limit (collaborators only, renewed every 6 months).
 blank_issues_enabled: false
 contact_links:
