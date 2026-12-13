@@ -9,9 +9,13 @@ This is where to report problems with, and ask for changes to, Mark Benson's Vas
 - Fleet Series (Victory Games' 2nd Fleet first, then the other Fleet games)
 - Here I Stand (Six-power card-driven game of the Reformation, 1517-1555)
 
-**[Report a problem](../../issues/new/choose)**: pick **Commands & Colors UE** for those modules, or **Other modules** for the rest; choose your module in the form. No GitHub account is needed: each module's
-**Report an issue** in its Help menu sends the report for you, with the details filled in. Please attach the game log
-the module names: it replays the game exactly, which is usually all it takes to find the fault.
+**Report from the module:** each module's **Help › Report an issue…** sends the report for you, with the details
+filled in and the module's own game files (the game log replays the game exactly, which is usually all it takes to
+find the fault). No GitHub account is needed, and you get a link to follow the issue here. If the module won't open,
+[this page](https://dice.commandsandcolors.workers.dev/report) takes a text-only report.
+
+Issues are opened only by the modules (Mark, 13 Dec 2026): there are no forms here, only the modules' files can be
+attached, and comments are limited to the maintainers. Anyone can read every report.
 
 ## Categories
 Every report carries readable categories, so you can list one module's or one game's reports:
@@ -33,10 +37,8 @@ C&C modules have their own repositories: [ccnapoleonics](https://github.com/Rive
    [vassalengine/vassal](https://github.com/vassalengine/vassal/issues) with a minimal example, and linked here.
 4. **not-a-bug** / **duplicate**: works as the rules say, or already reported (linked).
 
-## Training the computer opponent
-Playing against the computer with **Training mode** ticked, you can comment on its moves; **Send training report…** then opens the *Training report* form here with your comments filled in. These carry the label **training** and stay apart from bug reports: each comment is replayed in the exact position and becomes a test the computer must pass (**to-review** → **case-added** → **bot-fixed**; **disagree** when we think its move stands, **data-only** when there is nothing to fix). A training report holds no player names and no chat; sending one makes that game public training data.
-
-Rules questions and requests use the *Rules question or request* form. Please quote the rule book, card or FAQ.
+Rules questions and requests go the same way: choose **A rules question, or something you would like added or
+changed** in the module's report window. Please quote the rule book, card or FAQ.
 
 A report without the game files gets the **needs-files** label and a note asking for them; the label comes off by
 itself once a file is attached.
