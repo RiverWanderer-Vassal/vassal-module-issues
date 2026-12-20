@@ -65,6 +65,9 @@ jobs:
           gh label create "rules" --color "c5def5" --description "Rules interpretation" --force
           gh label create "duplicate" --color "cfd3d7" --description "Already reported" --force
           gh label create "not-a-bug" --color "ffffff" --description "Works as the rules say" --force
+          gh label create "translation" --color "0e8a16" --description "A wrong translation (words shown and suggested), from the module" --force
+          gh label create "translation: checks pass" --color "c2e0c6" --description "Translation check: module text found, the suggestion keeps its fills; meaning judged at triage" --force
+          gh label create "translation: needs a look" --color "fbca04" --description "Translation check: text not found or the suggestion drops something" --force
       - name: Give every module's issues its game's categories
         env:
           GH_TOKEN: ${{ github.token }}
