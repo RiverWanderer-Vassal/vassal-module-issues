@@ -8,6 +8,7 @@ This is where to report problems with, and ask for changes to, Mark Benson's Vas
 - Waterloo 200 (Vento Nuovo Games' game of the battle of 18 June 1815)
 - Fleet Series (Victory Games' 2nd Fleet first, then the other Fleet games)
 - Here I Stand (Six-power card-driven game of the Reformation, 1517-1555)
+- The Napoleonic Wars (Two to five player card-driven game of the Napoleonic Wars, 1805-1815)
 
 **Report from the module:** each module's **Help › Report an issue…** sends the report for you, with the details
 filled in and the module's own game files (the game log replays the game exactly, which is usually all it takes to
