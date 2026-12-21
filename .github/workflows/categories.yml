@@ -29,6 +29,7 @@ jobs:
               [["Fleet Series", "FLT"], ["mod: Fleet Series", "vendor: Victory Games", "designer: Joseph Balkoski", "series: Fleet"]],
               [["Here I Stand", "HIS"], ["mod: Here I Stand", "vendor: GMT Games", "designer: Ed Beach"]],
               [["The Napoleonic Wars", "TNW"], ["mod: The Napoleonic Wars", "vendor: GMT Games", "designer: Mark McLaughlin"]],
+              [["Liberté", "LIB"], ["mod: Liberté", "vendor: Valley Games", "designer: Martin Wallace"]],
             ];
             const key = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
             const find = (s) => { const k = key(s); const e = k && MODULES.find(([names]) => names.some((n) => key(n) === k)); return e ? e[1] : null; };
