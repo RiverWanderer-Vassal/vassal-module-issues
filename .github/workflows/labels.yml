@@ -45,6 +45,9 @@ jobs:
           gh label create "designer: Ed Beach" --color "ededed" --description "Game designed by Ed Beach" --force
           gh label create "mod: The Napoleonic Wars" --color "455a64" --description "Module: The Napoleonic Wars" --force
           gh label create "designer: Mark McLaughlin" --color "ededed" --description "Game designed by Mark McLaughlin" --force
+          gh label create "mod: Liberté" --color "455a64" --description "Module: Liberté" --force
+          gh label create "vendor: Valley Games" --color "ededed" --description "Game published by Valley Games" --force
+          gh label create "designer: Martin Wallace" --color "ededed" --description "Game designed by Martin Wallace" --force
           gh label create "feedback" --color "c2e0c6" --description "Feedback from a module's tutorial, scenario browser or Extended Edition" --force
           gh label create "tutorial" --color "c5def5" --description "About a module's tutorial" --force
           gh label create "scenarios" --color "c5def5" --description "About a module's scenarios and maps" --force
@@ -85,3 +88,4 @@ jobs:
           tag "mod: Fleet Series" "vendor: Victory Games" "designer: Joseph Balkoski" "series: Fleet"
           tag "mod: Here I Stand" "vendor: GMT Games" "designer: Ed Beach"
           tag "mod: The Napoleonic Wars" "vendor: GMT Games" "designer: Mark McLaughlin"
+          tag "mod: Liberté" "vendor: Valley Games" "designer: Martin Wallace"
