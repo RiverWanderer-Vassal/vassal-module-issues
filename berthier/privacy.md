@@ -1,0 +1,34 @@
+# Berthier (AI) privacy notice
+
+Berthier (AI) is a Discord bot run by Mark Benson, who is responsible for the information below. It answers questions and passes on news about Mark’s Vassal modules. An AI, Claude, reads the messages and writes the replies.
+
+## What it reads
+
+On the servers Gaming with Mark and Vassal Integration Services, it reads only the channels it has been set up to follow. There it sees the messages, the names and account numbers of the people who wrote them, the times, any reactions, and links to attached files. It does not read private messages.
+
+## How it is used
+
+Only to answer you, to find and fix problems in the modules, and to post news about them. It is never sold, never used for advertising and never used to train AI models.
+
+## Who handles it
+
+- **Cloudflare** runs the small program that connects the bot to Discord, and stores messages briefly while they are passed on.
+- **Anthropic**, the company behind Claude, processes the messages so that Claude can read them and reply.
+
+Both act as service providers. Nobody else is given your messages, unless the law requires it. A problem you report may be written up on the modules’ public issue tracker, without your name unless you agree.
+
+## How long it is kept
+
+- **On Cloudflare:** deleted within about a day.
+- **In Claude:** the working conversations in which messages were read are kept while the modules are being supported, and deleted when they are no longer needed. Anthropic then removes its copies under its own retention rules.
+- **Mark’s notes:** a short note of a problem and who reported it may be kept until it is fixed.
+
+Your messages stay on Discord until you or a moderator deletes them there.
+
+## Your choices
+
+You can ask to see, correct or delete what is held about you. Message Mark on Discord, or in a module use Help › Report an issue and choose “Request”. Please don’t put private details in a public issue. You can also complain to the [Information Commissioner’s Office](https://ico.org.uk).
+
+The reason for using this information is to support players and fix faults (legitimate interests).
+
+*Last updated: 26 December 2026.*
