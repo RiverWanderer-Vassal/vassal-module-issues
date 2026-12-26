@@ -19,8 +19,9 @@ Both act as service providers. Nobody else is given your messages, unless the la
 
 ## How long it is kept
 
-- **On Cloudflare:** deleted within about a day.
+- **On Cloudflare:** messages are deleted within about a day.
 - **In Claude:** the working conversations in which messages were read are kept while the modules are being supported, and deleted when they are no longer needed. Anthropic then removes its copies under its own retention rules.
+- **Greetings:** Berthier welcomes new members of Vassal Integration Services. It keeps the account number of each person it has greeted for a year, so that it greets nobody twice.
 - **Mark’s notes:** a short note of a problem and who reported it may be kept until it is fixed.
 
 Your messages stay on Discord until you or a moderator deletes them there.
