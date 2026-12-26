@@ -4,7 +4,7 @@ Berthier (AI) is a Discord bot run by Mark Benson, who is responsible for the in
 
 ## What it reads
 
-On the servers Gaming with Mark and Vassal Integration Services, it reads only the channels it has been set up to follow. There it sees the messages, the names and account numbers of the people who wrote them, the times, any reactions, and links to attached files. It does not read private messages.
+On the server Vassal Integration Services, it reads the text channels that are open to everyone, including the channels made for each game. On the server Gaming with Mark, it reads only #ccnue, the channel for module testers. In those channels it sees the messages, the names and account numbers of the people who wrote them, the times, any reactions, and links to attached files. It does not read private messages, or any other private channel.
 
 ## How it is used
 
