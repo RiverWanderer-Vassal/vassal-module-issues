@@ -8,7 +8,7 @@ On the server Vassal Integration Services, it reads the text channels that are o
 
 ## How it is used
 
-Only to answer you, to find and fix problems in the modules, and to post news about them. It is never sold, never used for advertising and never used to train AI models.
+Only to answer you, to find and fix problems in the modules, to post news about them, and to keep spam off Vassal Integration Services. It is never sold, never used for advertising and never used to train AI models.
 
 ## Who handles it
 
@@ -22,6 +22,7 @@ Both act as service providers. Nobody else is given your messages, unless the la
 - **On Cloudflare:** messages are deleted within about a day.
 - **In Claude:** the working conversations in which messages were read are kept while the modules are being supported, and deleted when they are no longer needed. Anthropic then removes its copies under its own retention rules.
 - **Greetings:** Berthier welcomes new members of Vassal Integration Services. It keeps the account number of each person it has greeted for 30 days, so that nobody who leaves and soon comes back is greeted again.
+- **Spam:** if an account posts the same message in more than three channels of Vassal Integration Services within ten minutes, Berthier bans it and Discord deletes its posts of the last hour. A copy of those posts, the account’s name and number and what was done go to the server’s admins in a private channel and are kept on Cloudflare for 30 days, so that a mistaken ban can be checked and undone. The owner, moderators and other bots are never banned this way.
 - **Mark’s notes:** a short note of a problem and who reported it may be kept until it is fixed.
 
 Your messages stay on Discord until you or a moderator deletes them there.
@@ -30,6 +31,6 @@ Your messages stay on Discord until you or a moderator deletes them there.
 
 You can ask to see, correct or delete what is held about you. Message Mark on Discord, or in a module use Help › Report an issue and choose “Request”. Please don’t put private details in a public issue. You can also complain to the [Information Commissioner’s Office](https://ico.org.uk).
 
-The reason for using this information is to support players and fix faults (legitimate interests).
+The reason for using this information is to support players, fix faults and keep the server free of spam (legitimate interests).
 
-*Last updated: 26 December 2026.*
+*Last updated: 29 December 2026.*
