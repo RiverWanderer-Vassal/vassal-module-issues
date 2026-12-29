@@ -22,6 +22,7 @@ Both act as service providers. Nobody else is given your messages, unless the la
 - **On Cloudflare:** messages are deleted within about a day.
 - **In Claude:** the working conversations in which messages were read are kept while the modules are being supported, and deleted when they are no longer needed. Anthropic then removes its copies under its own retention rules.
 - **Greetings:** Berthier welcomes new members of Vassal Integration Services. It keeps the account number of each person it has greeted for 30 days, so that nobody who leaves and soon comes back is greeted again.
+- **Tournament names:** if you register a name for a tournament, or a Tournament Director gives you one, Berthier keeps it with its code, your Discord name and account number, the dates, and the account number of the director who confirmed it. These are deleted 12 months after registering. The tournament name, its code and whether it’s confirmed are on a public list that the modules read. Your Discord name and account number are not on it.
 - **Mark’s notes:** a short note of a problem and who reported it may be kept until it is fixed.
 
 Your messages stay on Discord until you or a moderator deletes them there.
@@ -32,4 +33,4 @@ You can ask to see, correct or delete what is held about you. Message Mark on Di
 
 The reason for using this information is to support players and fix faults (legitimate interests).
 
-*Last updated: 26 December 2026.*
+*Last updated: 29 December 2026.*
