@@ -2,5 +2,21 @@
  "ccn": {
   "rules": "https://notebook.google.com/notebook/99e87f41-106d-4447-adfd-4beda7be25b8",
   "module": "https://notebook.google.com/notebook/2acf94ee-0013-43f9-a1a3-bedb42841f76"
+ },
+ "ccm": {
+  "rules": "https://notebook.google.com/notebook/e56e4fa0-8252-49cf-a09b-627ee359e875",
+  "module": "https://notebook.google.com/notebook/2f2e9f4e-89a1-4c49-bb47-9cdab9c81801"
+ },
+ "cca": {
+  "rules": "https://notebook.google.com/notebook/ed53a63f-9360-4749-8d3c-3784176e9264",
+  "module": "https://notebook.google.com/notebook/d558f975-4607-4826-b394-2a0e5f5050e7"
+ },
+ "ccsb": {
+  "rules": "https://notebook.google.com/notebook/2486e440-441c-43fe-8e48-95e0b52d2703",
+  "module": "https://notebook.google.com/notebook/dd8e7b1a-baf3-407b-b3f0-2dbaa5e97cd6"
+ },
+ "nep": {
+  "rules": "https://notebook.google.com/notebook/57005534-330a-4ddc-a450-64ee19e68d39",
+  "module": "https://notebook.google.com/notebook/be43cf22-4feb-4f37-a20f-5acbae370e0a"
  }
 }
