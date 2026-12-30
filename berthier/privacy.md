@@ -30,8 +30,8 @@ Your messages stay on Discord until you or a moderator deletes them there.
 
 ## Your choices
 
-You can ask to see, correct or delete what is held about you. Message Mark on Discord, or in a module use Help › Report an issue and choose “Request”. Please don’t put private details in a public issue. You can also complain to the [Information Commissioner’s Office](https://ico.org.uk).
+You can ask to see, correct or delete what is held about you. Message Mark on Discord, or in a module use Help › Report an issue and choose “Request”. Please don’t put private details in a public issue. If you are unhappy with how we handle your information, you can complain the same way: we acknowledge a complaint within 30 days and look into it. You can also complain to the [Information Commissioner’s Office](https://ico.org.uk).
 
 The reason for using this information is to support players, fix faults and keep the server free of spam (legitimate interests).
 
-*Last updated: 29 December 2026.*
+*Last updated: 30 December 2026.*
